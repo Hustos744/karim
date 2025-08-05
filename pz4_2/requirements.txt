@@ -1,0 +1,4 @@
+grpcio
+grpcio-tools
+SQLAlchemy
+mysql-connector-python

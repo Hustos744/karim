@@ -1,0 +1,17 @@
+!table
+!version 300
+!charset WindowsCyrillic
+
+Definition Table
+  Type NATIVE Charset "WindowsCyrillic"
+  Fields 5
+    ITV_name Char (15) ;
+    x Decimal (15, 6) ;
+    y Decimal (15, 6) ;
+    status Char (15) ;
+    region Char (15) ;
+begin_metadata
+"\IsReadOnly" = "FALSE"
+"\MapInfo" = ""
+"\MapInfo\TableID" = "c806b7e9-25f6-46f6-bb1a-ea19f063bbed"
+end_metadata

@@ -1,0 +1,52 @@
+syntax = "proto3";
+
+package user;
+
+option optimize_for = SPEED;
+option java_package = "com.example.grpcweb";
+option java_outer_classname = "UserProto";
+
+// Сервіс gRPC
+service UserService {
+  rpc CreateUser (UserRequest) returns (UserResponse);
+  rpc GetUser (UserId) returns (UserResponse);
+  rpc UpdateUser (UserRequest) returns (UserResponse);
+  rpc DeleteUser (UserId) returns (DeleteResponse);
+  rpc ListUsers (Empty) returns (UserList);
+}
+
+// Повідомлення для створення/оновлення користувача
+message UserRequest {
+  int32 id = 1;
+  string name = 2;
+  int32 age = 3;
+  string military_rank = 4;
+  string created_at = 5; // формат: "YYYY-MM-DD HH:MM:SS"
+}
+
+// Ідентифікатор користувача
+message UserId {
+  int32 id = 1;
+}
+
+// Відповідь з інформацією про користувача
+message UserResponse {
+  int32 id = 1;
+  string name = 2;
+  int32 age = 3;
+  string military_rank = 4;
+  string created_at = 5;
+}
+
+// Відповідь після видалення
+message DeleteResponse {
+  bool success = 1;
+}
+
+// Порожній запит (для ListUsers)
+message Empty {}
+
+// Відповідь зі списком користувачів
+message UserList {
+  repeated UserResponse users = 1;
+}

@@ -1,0 +1,18 @@
+!table
+!version 300
+!charset WindowsCyrillic
+
+Definition Table
+  File "Київська_область _растр.gif"
+  Type "RASTER"
+  (6296193.240000000224,5701160.450000000186) (344,94) Label "Точка 1",
+  (6306397.30999999959,5685175.870000000112) (409,186) Label "Точка 2",
+  (6326964.69000000041,5593547.889999999665) (551,742) Label "Точка 3",
+  (6259441.570000000298,5476013.389999999665) (159,1433) Label "Точка 4"
+  CoordSys Earth Projection 8, 1001, "m", 33, 0, 1, 6500000, 0
+  Units "m"
+begin_metadata
+"\IsReadOnly" = "FALSE"
+"\MapInfo" = ""
+"\MapInfo\TableID" = "a8519cfb-f432-429b-bd81-7eaf40b54a7e"
+end_metadata

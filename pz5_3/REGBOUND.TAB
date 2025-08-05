@@ -1,0 +1,21 @@
+!table
+!version 300
+!charset WindowsCyrillic
+
+Definition Table
+  Type NATIVE Charset "WindowsCyrillic"
+  Fields 9
+    КОД Char (10) Index 1 ;
+    ID Smallint Index 2 ;
+    СПАТУ Char (11) Index 3 ;
+    Назва Char (30) ;
+    Центр_області Char (30) ;
+    Кількість_районів Smallint ;
+    Населення Float Index 5 ;
+    Площа Float Index 4 ;
+    Довжина_кордону Float ;
+begin_metadata
+"\IsReadOnly" = "FALSE"
+"\MapInfo" = ""
+"\MapInfo\TableID" = "6ba32753-290d-47ba-9390-1fcb655806df"
+end_metadata

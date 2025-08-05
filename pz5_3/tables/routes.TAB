@@ -1,0 +1,16 @@
+!table
+!version 300
+!charset WindowsCyrillic
+
+Definition Table
+  Type NATIVE Charset "WindowsCyrillic"
+  Fields 4
+    start_point Char (15) ;
+    end_point Char (15) ;
+    length Integer ;
+    status Char (15) ;
+begin_metadata
+"\IsReadOnly" = "FALSE"
+"\MapInfo" = ""
+"\MapInfo\TableID" = "221e8303-a77a-4e91-8144-9cd8d21f19af"
+end_metadata

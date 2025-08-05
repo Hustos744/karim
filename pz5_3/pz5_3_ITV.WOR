@@ -1,0 +1,41 @@
+!Workspace
+!Version 1200
+!Charset WindowsCyrillic
+Open Table "REGBOUND" As REGBOUND Interactive
+Open Table "tables\ITV" As ITV Interactive
+Map From ITV,REGBOUND
+  Position (0.0666667,1.58333) Units "in"
+  Width 10.625 Units "in" Height 5.5 Units "in" 
+Set Window FrontWindow() ScrollBars Off Autoscroll On Enhanced On Smooth Text Antialias Image High
+Set Map
+  CoordSys Earth Projection 1, 104
+  Center (32.17297975,49.83081799)
+  Zoom 930.4332934 Units "km"
+  Preserve Zoom Display Zoom
+  Distance Units "km" Area Units "sq km" XY Units "degree"
+Set Map
+  Layer 1
+    Display Graphic
+    Global Pen (1,2,0) Brush (2,16777215,16777215) Symbol (35,0,12) Line (1,2,0) Font ("Tahoma",0,9,0)
+    Label Line Arrow Position Center Font ("Tahoma",0,9,0) Pen (1,2,0) 
+      With ITV_name
+      Parallel On Auto Off Overlap Off Duplicates On PartialSegments Off Offset 2
+      Visibility On AutoPosition On AutoSizes 4 AutoSizeStep 50 SuppressIfNoFit On AutoCallout Off
+  Layer 2
+    Display Graphic
+    Global Pen (1,2,0) Brush (2,16777215,16777215) Symbol (35,0,12) Line (1,2,0) Font ("Tahoma",0,9,0)
+    Label Line None Position Center Font ("Tahoma",0,18,0) Pen (1,2,0) 
+      With йнд
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+Set Map Layer 1 Editable
+Set Window FrontWindow() Printer
+ Name "MapInfo PDF Printer Version 16.0 x64" Orientation Portrait Copies 1
+ Papersize 9
+Browse * From ITV
+  Position (0.691667,2.41667) Units "in"
+  Width 10.625 Units "in" Height 5.5 Units "in" 
+set window FrontWindow() Font ("Segoe UI",0,9,0)
+Set Window FrontWindow() Printer
+ Name "MapInfo PDF Printer Version 16.0 x64" Orientation Portrait Copies 1
+ Papersize 9

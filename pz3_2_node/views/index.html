@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Kursants CRUD</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+<div class="container py-4">
+  <h1 class="mb-4">Список курсантів</h1>
+  <button class="btn btn-primary mb-3 w-100" data-bs-toggle="modal" data-bs-target="#addModal">Додати курсанта</button>
+
+  <table class="table table-bordered table-hover">
+    <thead class="table-dark">
+    <tr>
+      <th>ID</th><th>Ім'я</th><th>Вік</th><th>Звання</th><th>Дата створення</th><th>Дії</th>
+    </tr>
+    </thead>
+    <tbody id="kursantsTableBody"></tbody>
+  </table>
+
+  <!-- Пагінація -->
+  <div id="pagination" class="d-flex justify-content-center mt-3"></div>
+</div>
+
+<!-- Модальне вікно: Додавання -->
+<div class="modal fade" id="addModal" tabindex="-1">
+  <div class="modal-dialog">
+    <form method="POST" action="/add" class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Додати курсанта</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input name="name" class="form-control mb-2" placeholder="Ім'я" required>
+        <input name="age" type="number" class="form-control mb-2" placeholder="Вік" required>
+        <input name="military_rank" class="form-control mb-2" placeholder="Звання" required>
+      </div>
+      <div class="modal-footer">
+        <button type="submit" class="btn btn-success">Зберегти</button>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Скасувати</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Модальне вікно: Редагування -->
+<div class="modal fade" id="editModal" tabindex="-1">
+  <div class="modal-dialog">
+    <form id="editForm" method="POST" class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Редагувати курсанта</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input name="name" id="editName" class="form-control mb-2" required>
+        <input name="age" type="number" id="editAge" class="form-control mb-2" required>
+        <input name="military_rank" id="editRank" class="form-control mb-2" required>
+      </div>
+      <div class="modal-footer">
+        <button type="submit" class="btn btn-primary">Оновити</button>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Скасувати</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  let kursantsData = [];
+  let currentPage = 1;
+  const rowsPerPage = 15;
+
+  function fetchKursants() {
+    fetch('/api/kursants')
+            .then(res => res.json())
+            .then(data => {
+              kursantsData = data;
+              renderTable();
+              renderPagination();
+            });
+  }
+
+  function renderTable() {
+    const tbody = document.getElementById('kursantsTableBody');
+    tbody.innerHTML = '';
+
+    const start = (currentPage - 1) * rowsPerPage;
+    const end = start + rowsPerPage;
+    const pageItems = kursantsData.slice(start, end);
+
+    pageItems.forEach(k => {
+      const row = document.createElement('tr');
+      row.innerHTML = `
+        <td>${k.id}</td>
+        <td>${k.name}</td>
+        <td>${k.age}</td>
+        <td>${k.military_rank}</td>
+        <td>${new Date(k.created_at).toISOString().split('T')[0]}</td>
+        <td>
+          <button class="btn btn-sm btn-warning me-1" onclick='showEditModal(${JSON.stringify(k)})'>Редагувати</button>
+          <form method="POST" action="/delete/${k.id}" style="display:inline" onsubmit="return confirm('Ви впевнені, що хочете видалити?');">
+            <button type="submit" class="btn btn-sm btn-danger">Видалити</button>
+          </form>
+        </td>`;
+      tbody.appendChild(row);
+    });
+  }
+
+  function renderPagination() {
+    const pagination = document.getElementById('pagination');
+    pagination.innerHTML = '';
+
+    const pageCount = Math.ceil(kursantsData.length / rowsPerPage);
+
+    // Кнопка "Назад"
+    const prevBtn = document.createElement('button');
+    prevBtn.textContent = '← Назад';
+    prevBtn.className = 'btn btn-outline-primary btn-sm mx-1';
+    prevBtn.disabled = currentPage === 1;
+    prevBtn.onclick = () => {
+      if (currentPage > 1) {
+        currentPage--;
+        renderTable();
+        renderPagination();
+      }
+    };
+    pagination.appendChild(prevBtn);
+
+    // Номери сторінок
+    for (let i = 1; i <= pageCount; i++) {
+      const btn = document.createElement('button');
+      btn.className = `btn btn-sm mx-1 ${i === currentPage ? 'btn-primary' : 'btn-outline-primary'}`;
+      btn.textContent = i;
+      btn.onclick = () => {
+        currentPage = i;
+        renderTable();
+        renderPagination();
+      };
+      pagination.appendChild(btn);
+    }
+
+    // Кнопка "Вперед"
+    const nextBtn = document.createElement('button');
+    nextBtn.textContent = 'Вперед →';
+    nextBtn.className = 'btn btn-outline-primary btn-sm mx-1';
+    nextBtn.disabled = currentPage === pageCount;
+    nextBtn.onclick = () => {
+      if (currentPage < pageCount) {
+        currentPage++;
+        renderTable();
+        renderPagination();
+      }
+    };
+    pagination.appendChild(nextBtn);
+  }
+
+  function showEditModal(k) {
+    document.getElementById('editName').value = k.name;
+    document.getElementById('editAge').value = k.age;
+    document.getElementById('editRank').value = k.military_rank;
+    document.getElementById('editForm').action = '/edit/' + k.id;
+
+    const editModal = new bootstrap.Modal(document.getElementById('editModal'));
+    editModal.show();
+  }
+
+  document.addEventListener('DOMContentLoaded', fetchKursants);
+</script>
+
+</body>
+</html>

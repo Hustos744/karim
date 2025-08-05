@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Курсанти</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    table {
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+      background: white;
+      border-radius: 0.375rem;
+      overflow: hidden;
+    }
+    .table thead {
+      background-color: #0d6efd;
+      color: white;
+    }
+    .modal-label {
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body class="p-5">
+
+  <h2 class="mb-4">Список курсантів</h2>
+
+  <!-- Кнопка для додавання -->
+  <button class="btn btn-success btn-lg mb-4 w-100" data-bs-toggle="modal" data-bs-target="#addModal">
+    <i class="bi bi-plus-circle me-2"></i>Додати курсанта
+  </button>
+
+  <!-- Таблиця -->
+  <div class="table-responsive">
+    <table class="table table-bordered table-hover align-middle mb-4">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Ім'я</th>
+          <th>Вік</th>
+          <th>Звання</th>
+          <th>Дата</th>
+          <th class="text-center" style="width: 120px;">Дії</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for k in page_obj.object_list %}
+        <tr data-id="{{ k.id }}"
+            data-name="{{ k.name|escapejs }}"
+            data-age="{{ k.age }}"
+            data-rank="{{ k.military_rank|escapejs }}"
+            data-date="{{ k.created_at|date:'Y-m-d\\TH:i' }}">
+          <td>{{ k.id }}</td>
+          <td>{{ k.name }}</td>
+          <td>{{ k.age }}</td>
+          <td>{{ k.military_rank }}</td>
+          <td>{{ k.created_at|date:"d.m.Y H:i" }}</td>
+          <td class="text-center">
+            <button class="btn btn-sm btn-warning me-1 btn-edit" title="Редагувати" data-bs-toggle="modal" data-bs-target="#editModal">
+              <i class="bi bi-pencil"></i>
+            </button>
+            <button class="btn btn-sm btn-danger btn-delete" title="Видалити" data-bs-toggle="modal" data-bs-target="#deleteModal">
+              <i class="bi bi-trash"></i>
+            </button>
+          </td>
+        </tr>
+        {% empty %}
+        <tr>
+          <td colspan="6" class="text-center text-muted">Курсантів не знайдено</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Pagination -->
+  <nav aria-label="Pagination">
+    <ul class="pagination justify-content-center">
+      {% if page_obj.has_previous %}
+      <li class="page-item">
+        <a class="page-link" href="?page={{ page_obj.previous_page_number }}" aria-label="Попередня">&laquo;</a>
+      </li>
+      {% else %}
+      <li class="page-item disabled"><span class="page-link">&laquo;</span></li>
+      {% endif %}
+
+      {% for num in page_obj.paginator.page_range %}
+        {% if num >= page_obj.number|add:'-3' and num <= page_obj.number|add:'3' %}
+          {% if num == page_obj.number %}
+          <li class="page-item active" aria-current="page"><span class="page-link">{{ num }}</span></li>
+          {% else %}
+          <li class="page-item"><a class="page-link" href="?page={{ num }}">{{ num }}</a></li>
+          {% endif %}
+        {% endif %}
+      {% endfor %}
+
+      {% if page_obj.has_next %}
+      <li class="page-item">
+        <a class="page-link" href="?page={{ page_obj.next_page_number }}" aria-label="Наступна">&raquo;</a>
+      </li>
+      {% else %}
+      <li class="page-item disabled"><span class="page-link">&raquo;</span></li>
+      {% endif %}
+    </ul>
+  </nav>
+
+  <!-- Add Modal -->
+  <div class="modal fade" id="addModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <form method="POST" action="{% url 'add_kursant' %}">
+          {% csrf_token %}
+          <div class="modal-header">
+            <h5 class="modal-title">Додати курсанта</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрити"></button>
+          </div>
+          <div class="modal-body">
+            {{ form.as_p }}
+          </div>
+          <div class="modal-footer">
+            <button type="submit" class="btn btn-success">Додати</button>
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Скасувати</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Edit Modal -->
+  <div class="modal fade" id="editModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <form method="POST" id="editForm" action="">
+          {% csrf_token %}
+          <div class="modal-header">
+            <h5 class="modal-title">Редагувати курсанта</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрити"></button>
+          </div>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label for="editName" class="form-label modal-label">Ім'я</label>
+              <input type="text" class="form-control" id="editName" name="name" required />
+            </div>
+            <div class="mb-3">
+              <label for="editAge" class="form-label modal-label">Вік</label>
+              <input type="number" class="form-control" id="editAge" name="age" required min="0" />
+            </div>
+            <div class="mb-3">
+              <label for="editRank" class="form-label modal-label">Звання</label>
+              <input type="text" class="form-control" id="editRank" name="military_rank" required />
+            </div>
+            <div class="mb-3">
+              <label for="editDate" class="form-label modal-label">Дата</label>
+              <input type="datetime-local" class="form-control" id="editDate" name="created_at" required />
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="submit" class="btn btn-primary">Зберегти</button>
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Скасувати</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Delete Modal -->
+  <div class="modal fade" id="deleteModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <form method="POST" id="deleteForm" action="">
+          {% csrf_token %}
+          <div class="modal-header">
+            <h5 class="modal-title">Видалити курсанта</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрити"></button>
+          </div>
+          <div class="modal-body">
+            <p>Ви дійсно хочете видалити <strong id="deleteName"></strong>?</p>
+          </div>
+          <div class="modal-footer">
+            <button type="submit" class="btn btn-danger">Так</button>
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Ні</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const editModal = document.getElementById('editModal');
+      const deleteModal = document.getElementById('deleteModal');
+
+      // Кнопки редагування
+      document.querySelectorAll('.btn-edit').forEach(button => {
+        button.addEventListener('click', () => {
+          const tr = button.closest('tr');
+          const id = tr.dataset.id;
+          const name = tr.dataset.name;
+          const age = tr.dataset.age;
+          const rank = tr.dataset.rank;
+          const date = tr.dataset.date;
+
+          document.getElementById('editName').value = name;
+          document.getElementById('editAge').value = age;
+          document.getElementById('editRank').value = rank;
+          document.getElementById('editDate').value = date;
+          document.getElementById('editForm').action = `{% url 'edit_kursant' 0 %}`.replace('0', id);
+        });
+      });
+
+      // Кнопки видалення
+      document.querySelectorAll('.btn-delete').forEach(button => {
+        button.addEventListener('click', () => {
+          const tr = button.closest('tr');
+          const id = tr.dataset.id;
+          const name = tr.dataset.name;
+          document.getElementById('deleteName').textContent = name;
+          document.getElementById('deleteForm').action = `{% url 'delete_kursant' 0 %}`.replace('0', id);
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

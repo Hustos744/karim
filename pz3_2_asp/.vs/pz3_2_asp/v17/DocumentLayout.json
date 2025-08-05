@@ -1,0 +1,472 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ITS\\pz3_2_asp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|d:\\its\\pz3_2_asp\\pz3_2_asp.client\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|solutionrelative:pz3_2_asp.client\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|d:\\its\\pz3_2_asp\\pz3_2_asp.client\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|solutionrelative:pz3_2_asp.client\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|d:\\its\\pz3_2_asp\\pz3_2_asp.client\\src\\components\\deletemodal.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|solutionrelative:pz3_2_asp.client\\src\\components\\deletemodal.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|d:\\its\\pz3_2_asp\\pz3_2_asp.client\\src\\components\\kursantform.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|solutionrelative:pz3_2_asp.client\\src\\components\\kursantform.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|d:\\its\\pz3_2_asp\\pz3_2_asp.client\\src\\components\\kursantlist.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|solutionrelative:pz3_2_asp.client\\src\\components\\kursantlist.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|d:\\its\\pz3_2_asp\\pz3_2_asp.client\\src\\components\\kursantmodal.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|solutionrelative:pz3_2_asp.client\\src\\components\\kursantmodal.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|d:\\its\\pz3_2_asp\\pz3_2_asp.client\\eslint.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|solutionrelative:pz3_2_asp.client\\eslint.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|d:\\its\\pz3_2_asp\\pz3_2_asp.client\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|solutionrelative:pz3_2_asp.client\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|d:\\its\\pz3_2_asp\\pz3_2_asp.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|solutionrelative:pz3_2_asp.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|d:\\its\\pz3_2_asp\\pz3_2_asp.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|solutionrelative:pz3_2_asp.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|d:\\its\\pz3_2_asp\\pz3_2_asp.server\\pz3_2_asp.server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|solutionrelative:pz3_2_asp.server\\pz3_2_asp.server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|d:\\its\\pz3_2_asp\\pz3_2_asp.server\\data\\kursantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|solutionrelative:pz3_2_asp.server\\data\\kursantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|d:\\its\\pz3_2_asp\\pz3_2_asp.server\\controllers\\kursantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|solutionrelative:pz3_2_asp.server\\controllers\\kursantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|d:\\its\\pz3_2_asp\\pz3_2_asp.server\\models\\kursant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|solutionrelative:pz3_2_asp.server\\models\\kursant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|d:\\its\\pz3_2_asp\\pz3_2_asp.server\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|solutionrelative:pz3_2_asp.server\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|d:\\its\\pz3_2_asp\\pz3_2_asp.client\\src\\api\\kursants.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|solutionrelative:pz3_2_asp.client\\src\\api\\kursants.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|d:\\its\\pz3_2_asp\\pz3_2_asp.server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|solutionrelative:pz3_2_asp.server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|d:\\its\\pz3_2_asp\\pz3_2_asp.server\\pz3_2_asp.server.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|solutionrelative:pz3_2_asp.server\\pz3_2_asp.server.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|d:\\its\\pz3_2_asp\\pz3_2_asp.client\\pz3_2_asp.client.esproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|solutionrelative:pz3_2_asp.client\\pz3_2_asp.client.esproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|d:\\its\\pz3_2_asp\\pz3_2_asp.server\\changelog.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{11A60A31-A80E-4E71-B093-5F3F597A27BD}|pz3_2_asp.Server\\pz3_2_asp.Server.csproj|solutionrelative:pz3_2_asp.server\\changelog.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|d:\\its\\pz3_2_asp\\pz3_2_asp.client\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|solutionrelative:pz3_2_asp.client\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|d:\\its\\pz3_2_asp\\pz3_2_asp.client\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|solutionrelative:pz3_2_asp.client\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|d:\\its\\pz3_2_asp\\pz3_2_asp.client\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|solutionrelative:pz3_2_asp.client\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|d:\\its\\pz3_2_asp\\pz3_2_asp.client\\src\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|solutionrelative:pz3_2_asp.client\\src\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|d:\\its\\pz3_2_asp\\pz3_2_asp.client\\src\\components\\kursantform.jsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|solutionrelative:pz3_2_asp.client\\src\\components\\kursantform.jsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|d:\\its\\pz3_2_asp\\pz3_2_asp.client\\changelog.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|solutionrelative:pz3_2_asp.client\\changelog.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|d:\\its\\pz3_2_asp\\pz3_2_asp.client\\src\\components\\kursantlist.jsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{2954B4F6-D183-8289-DFB6-6FB7A1375DF2}|pz3_2_asp.client\\pz3_2_asp.client.esproj|solutionrelative:pz3_2_asp.client\\src\\components\\kursantlist.jsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 24,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "index.css",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\index.css",
+              "RelativeDocumentMoniker": "pz3_2_asp.client\\src\\index.css",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\index.css",
+              "RelativeToolTip": "pz3_2_asp.client\\src\\index.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-05-20T10:03:28.903Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "pz3_2_asp.Server\\appsettings.Development.json",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\appsettings.Development.json",
+              "RelativeToolTip": "pz3_2_asp.Server\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-27T10:34:20.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "pz3_2_asp.Server\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\Properties\\launchSettings.json",
+              "RelativeToolTip": "pz3_2_asp.Server\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-27T10:30:43.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "pz3_2_asp.Server.http",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\pz3_2_asp.Server.http",
+              "RelativeDocumentMoniker": "pz3_2_asp.Server\\pz3_2_asp.Server.http",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\pz3_2_asp.Server.http",
+              "RelativeToolTip": "pz3_2_asp.Server\\pz3_2_asp.Server.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-05-27T10:15:15.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeleteModal.jsx",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\Components\\DeleteModal.jsx",
+              "RelativeDocumentMoniker": "pz3_2_asp.client\\src\\Components\\DeleteModal.jsx",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\Components\\DeleteModal.jsx",
+              "RelativeToolTip": "pz3_2_asp.client\\src\\Components\\DeleteModal.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-05-21T07:09:25.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "KursantModal.jsx",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\Components\\KursantModal.jsx",
+              "RelativeDocumentMoniker": "pz3_2_asp.client\\src\\Components\\KursantModal.jsx",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\Components\\KursantModal.jsx",
+              "RelativeToolTip": "pz3_2_asp.client\\src\\Components\\KursantModal.jsx",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAD8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-05-21T07:08:59.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "kursants.js",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\api\\kursants.js",
+              "RelativeDocumentMoniker": "pz3_2_asp.client\\src\\api\\kursants.js",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\api\\kursants.js",
+              "RelativeToolTip": "pz3_2_asp.client\\src\\api\\kursants.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-21T06:38:25.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KursantForm.jsx",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\Components\\KursantForm.jsx",
+              "RelativeDocumentMoniker": "pz3_2_asp.client\\src\\Components\\KursantForm.jsx",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\Components\\KursantForm.jsx",
+              "RelativeToolTip": "pz3_2_asp.client\\src\\Components\\KursantForm.jsx",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-05-21T05:49:01.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "KursantForm.jsx",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\Components\\KursantForm.jsx",
+              "RelativeDocumentMoniker": "pz3_2_asp.client\\src\\Components\\KursantForm.jsx",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\Components\\KursantForm.jsx",
+              "RelativeToolTip": "pz3_2_asp.client\\src\\Components\\KursantForm.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-05-21T05:48:01.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\index.html",
+              "RelativeDocumentMoniker": "pz3_2_asp.client\\index.html",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\index.html",
+              "RelativeToolTip": "pz3_2_asp.client\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-20T10:44:41.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CHANGELOG.md",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\CHANGELOG.md",
+              "RelativeDocumentMoniker": "pz3_2_asp.client\\CHANGELOG.md",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\CHANGELOG.md",
+              "RelativeToolTip": "pz3_2_asp.client\\CHANGELOG.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-05-20T10:04:43.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "vite.config.js",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\vite.config.js",
+              "RelativeDocumentMoniker": "pz3_2_asp.client\\vite.config.js",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\vite.config.js",
+              "RelativeToolTip": "pz3_2_asp.client\\vite.config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-20T10:03:48.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "eslint.config.js",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\eslint.config.js",
+              "RelativeDocumentMoniker": "pz3_2_asp.client\\eslint.config.js",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\eslint.config.js",
+              "RelativeToolTip": "pz3_2_asp.client\\eslint.config.js",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-20T10:03:35.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "KursantList.jsx",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\Components\\KursantList.jsx",
+              "RelativeDocumentMoniker": "pz3_2_asp.client\\src\\Components\\KursantList.jsx",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\Components\\KursantList.jsx",
+              "RelativeToolTip": "pz3_2_asp.client\\src\\Components\\KursantList.jsx",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-05-20T10:00:46.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "package.json",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\package.json",
+              "RelativeDocumentMoniker": "pz3_2_asp.client\\package.json",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\package.json",
+              "RelativeToolTip": "pz3_2_asp.client\\package.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-20T09:46:45.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "pz3_2_asp.Server.csproj",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_ASP\\pz3_2_asp.Server\\pz3_2_asp.Server.csproj",
+              "RelativeDocumentMoniker": "pz3_2_asp.Server\\pz3_2_asp.Server.csproj",
+              "ToolTip": "D:\\ITS\\pz3_2_ASP\\pz3_2_asp.Server\\pz3_2_asp.Server.csproj",
+              "RelativeToolTip": "pz3_2_asp.Server\\pz3_2_asp.Server.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-20T09:05:29.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\appsettings.json",
+              "RelativeDocumentMoniker": "pz3_2_asp.Server\\appsettings.json",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\appsettings.json",
+              "RelativeToolTip": "pz3_2_asp.Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-20T09:06:29.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "pz3_2_asp.client.esproj",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_ASP\\pz3_2_asp.client\\pz3_2_asp.client.esproj",
+              "RelativeDocumentMoniker": "pz3_2_asp.client\\pz3_2_asp.client.esproj",
+              "ToolTip": "D:\\ITS\\pz3_2_ASP\\pz3_2_asp.client\\pz3_2_asp.client.esproj",
+              "RelativeToolTip": "pz3_2_asp.client\\pz3_2_asp.client.esproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-20T09:08:59.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CHANGELOG.md",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\CHANGELOG.md",
+              "RelativeDocumentMoniker": "pz3_2_asp.Server\\CHANGELOG.md",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\CHANGELOG.md",
+              "RelativeToolTip": "pz3_2_asp.Server\\CHANGELOG.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-05-20T09:08:27.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\Program.cs",
+              "RelativeDocumentMoniker": "pz3_2_asp.Server\\Program.cs",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\Program.cs",
+              "RelativeToolTip": "pz3_2_asp.Server\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T09:08:00.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "KursantController.cs",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\Controllers\\KursantController.cs",
+              "RelativeDocumentMoniker": "pz3_2_asp.Server\\Controllers\\KursantController.cs",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\Controllers\\KursantController.cs",
+              "RelativeToolTip": "pz3_2_asp.Server\\Controllers\\KursantController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T09:07:39.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "KursantDbContext.cs",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\Data\\KursantDbContext.cs",
+              "RelativeDocumentMoniker": "pz3_2_asp.Server\\Data\\KursantDbContext.cs",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\Data\\KursantDbContext.cs",
+              "RelativeToolTip": "pz3_2_asp.Server\\Data\\KursantDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T09:06:16.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Kursant.cs",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\Models\\Kursant.cs",
+              "RelativeDocumentMoniker": "pz3_2_asp.Server\\Models\\Kursant.cs",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.Server\\Models\\Kursant.cs",
+              "RelativeToolTip": "pz3_2_asp.Server\\Models\\Kursant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T09:05:46.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.jsx",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\main.jsx",
+              "RelativeDocumentMoniker": "pz3_2_asp.client\\src\\main.jsx",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\main.jsx",
+              "RelativeToolTip": "pz3_2_asp.client\\src\\main.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-05-20T09:05:05.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.jsx",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\App.jsx",
+              "RelativeDocumentMoniker": "pz3_2_asp.client\\src\\App.jsx",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\App.jsx",
+              "RelativeToolTip": "pz3_2_asp.client\\src\\App.jsx",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-05-20T09:05:00.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "KursantList.jsx",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\Components\\KursantList.jsx",
+              "RelativeDocumentMoniker": "pz3_2_asp.client\\src\\Components\\KursantList.jsx",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\Components\\KursantList.jsx",
+              "RelativeToolTip": "pz3_2_asp.client\\src\\Components\\KursantList.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-05-20T09:04:14.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "App.css",
+              "DocumentMoniker": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\App.css",
+              "RelativeDocumentMoniker": "pz3_2_asp.client\\src\\App.css",
+              "ToolTip": "D:\\ITS\\pz3_2_asp\\pz3_2_asp.client\\src\\App.css",
+              "RelativeToolTip": "pz3_2_asp.client\\src\\App.css",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-05-20T09:04:59.28Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

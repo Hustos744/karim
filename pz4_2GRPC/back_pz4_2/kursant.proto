@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+package kursant;
+
+service KursantService {
+  rpc GetKursants (Empty) returns (KursantList);
+  rpc GetKursant (KursantId) returns (Kursant);
+  rpc CreateKursant (Kursant) returns (Kursant);
+  rpc UpdateKursant (Kursant) returns (Kursant);
+  rpc DeleteKursant (KursantId) returns (Empty);
+}
+
+message Empty {}
+
+message KursantId {
+  int64 id = 1;
+}
+
+message Kursant {
+  int64 id = 1;
+  string name = 2;
+  int32 age = 3;
+  string military_rank = 4;
+  string created_at = 5;
+}
+
+message KursantList {
+  repeated Kursant kursants = 1;
+}

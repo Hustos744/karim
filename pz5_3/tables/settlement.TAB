@@ -1,0 +1,17 @@
+!table
+!version 300
+!charset WindowsCyrillic
+
+Definition Table
+  Type NATIVE Charset "WindowsCyrillic"
+  Fields 5
+    settlement_name Char (15) ;
+    x Decimal (10, 6) ;
+    y Decimal (10, 6) ;
+    population Integer ;
+    status Char (15) ;
+begin_metadata
+"\IsReadOnly" = "FALSE"
+"\MapInfo" = ""
+"\MapInfo\TableID" = "a5386bf0-27c0-48b2-af74-f5c0f01efa05"
+end_metadata

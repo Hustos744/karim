@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/PostClient" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/browser/back" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/messanger/front" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/pz1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/pz3_2_react" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/pz3_2_spring" vcs="Git" />
+  </component>
+</project>

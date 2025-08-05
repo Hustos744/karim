@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  grpc-envoy:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: grpc-envoy
+    ports:
+      - "8080:8080"     # Порт Envoy для HTTP/gRPC-Web
+      - "50051:50051"   # Порт для gRPC сервера безпосередньо
+    restart: unless-stopped

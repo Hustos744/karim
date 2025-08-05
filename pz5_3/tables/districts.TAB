@@ -1,0 +1,17 @@
+!table
+!version 300
+!charset WindowsCyrillic
+
+Definition Table
+  Type NATIVE Charset "WindowsCyrillic"
+  Fields 5
+    district_name Char (15) ;
+    x Decimal (10, 6) ;
+    y Decimal (10, 6) ;
+    population Integer ;
+    area Integer ;
+begin_metadata
+"\IsReadOnly" = "FALSE"
+"\MapInfo" = ""
+"\MapInfo\TableID" = "b6766cd4-cddd-4a15-a912-d65d6f0ba845"
+end_metadata

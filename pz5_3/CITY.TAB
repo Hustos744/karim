@@ -1,0 +1,20 @@
+!table
+!version 300
+!charset WindowsCyrillic
+
+Definition Table
+  Type NATIVE Charset "WindowsCyrillic"
+  Fields 8
+    КОД Char (10) Index 2 ;
+    Назва Char (30) ;
+    СПАТУ Char (11) ;
+    Кількість_жителів Float ;
+    Площа Float ;
+    Стан Smallint ;
+    Щільність Smallint ;
+    Значення_політико_адміністратив Smallint ;
+begin_metadata
+"\IsReadOnly" = "FALSE"
+"\MapInfo" = ""
+"\MapInfo\TableID" = "021ebb71-4da0-4382-a1e5-f0b81df17bc6"
+end_metadata

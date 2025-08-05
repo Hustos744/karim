@@ -1,0 +1,6 @@
+@pz3_2_asp.Server_HostAddress = http://localhost:5212
+
+GET {{pz3_2_asp.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

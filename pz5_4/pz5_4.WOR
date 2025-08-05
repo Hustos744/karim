@@ -1,0 +1,214 @@
+!Workspace
+!Version 1250
+!Charset WindowsCyrillic
+Open Table "D:\MapInfo\Карти для MapInfo\Карты для MapInfo\Ukraine\REGBOUND" As REGBOUND Interactive
+Open Table "D:\MapInfo\Карти для MapInfo\Карты для MapInfo\Ukraine\CITY" As CITY Interactive
+Open Table "D:\MapInfo\Карти для MapInfo\Карты для MapInfo\Ukraine\GARDEN" As GARDEN Interactive
+Open Table "D:\MapInfo\Карти для MapInfo\Карты для MapInfo\Ukraine\AERODROM" As AERODROM Interactive
+Map From REGBOUND,AERODROM,CITY
+  Position (0.0666667,1.58333) Units "in"
+  Width 10.625 Units "in" Height 5.5 Units "in" 
+Set Window FrontWindow() ScrollBars Off Autoscroll On Enhanced On Smooth Text Antialias Image High
+Set Map
+  CoordSys Earth Projection 1, 0
+  Center (30.53902496,47.3431643)
+  Zoom 1976.797221 Units "km"
+  Preserve Zoom Display Zoom
+  Distance Units "km" Area Units "sq km" XY Units "degree"
+shade 1 with Населення ranges apply all use color Brush (2,16711680,16777215) 
+  945.4: 1194.5 Brush (2,32768,16777215) Pen (1,2,0) ,
+  1194.5: 1352.1 Brush (2,5287936,16777215) Pen (1,2,0) ,
+  1352.1: 1466.8 Brush (2,11587584,16777215) Pen (1,2,0) ,
+  1466.8: 1517 Brush (2,16769024,16777215) Pen (1,2,0) ,
+  1517: 1889.7 Brush (2,16760832,16777215) Pen (1,2,0) ,
+  1889.7: 2094.8 Brush (2,16752640,16777215) Pen (1,2,0) ,
+  2094.8: 2606.5 Brush (2,16744448,16777215) Pen (1,2,0) ,
+  2606.5: 2753.8 Brush (2,16736256,16777215) Pen (1,2,0) ,
+  2753.8: 2827.1 Brush (2,16728064,16777215) Pen (1,2,0) ,
+  2827.1: 3888.8 Brush (2,16719872,16777215) Pen (1,2,0) ,
+  3888.8: 5266.9 Brush (2,16711680,16777215) Pen (1,2,0) 
+  default Brush (2,16777215,16777215) Pen (1,2,0) 
+  # use 1 round 0.01 inflect on Brush (2,16776960,16777215) at 3 by 0 color 1 # 
+Set Map
+  Layer 1
+    Display Value
+    Global Pen (1,2,0)  Brush (2,16777215,16777215)  Symbol (35,0,12)  Line (1,2,0)  Font ("Tahoma",0,9,0)
+    Selectable Off
+  Layer 2
+    Display Graphic
+    Global Pen (1,2,0) Brush (2,16777215,16777215) Symbol (35,0,12) Line (1,2,0) Font ("Tahoma",0,9,0)
+    Label Line None Position Center Font ("Tahoma",0,9,0) Pen (1,2,0) 
+      With КОД
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+  Layer 3
+    Display Graphic
+    Global Pen (1,2,0) Brush (2,16777215,16777215) Symbol (35,0,12) Line (1,2,0) Font ("Tahoma",0,9,0)
+    Label Line Arrow Position Right Font ("Tahoma",0,9,0) Pen (1,2,0) 
+      With КОД
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+  Layer 4
+    Display Graphic
+    Global Pen (1,2,0) Brush (2,16777215,16777215) Symbol (35,0,12) Line (1,2,0) Font ("Tahoma",0,9,0)
+    Label Line None Position Center Font ("Tahoma",0,9,0) Pen (1,2,0) 
+      With КОД
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+set legend 
+  layer 1 
+    display on 
+    shades on 
+    symbols off 
+    lines off 
+    count on 
+    title auto Font ("Arial",0,9,0)
+    subtitle auto Font ("Arial",0,8,0)
+    ascending off 
+    ranges Font ("Arial",0,8,0)
+      auto display off ,
+      auto display on ,
+      auto display on ,
+      auto display on ,
+      auto display on ,
+      auto display on ,
+      auto display on ,
+      auto display on ,
+      auto display on ,
+      auto display on ,
+      auto display on ,
+      auto display on  
+Set Window FrontWindow() Printer
+ Name "MapInfo PDF Printer Version 16.0 x64" Orientation Portrait Copies 1
+ Papersize 9
+Layout Designer
+  Position (0.483333,2.13333) Units "in"
+  Width 10.625 Units "in" Height 5.5 Units "in" 
+  Dim uniqueLayoutWin As Integer
+  uniqueLayoutWin = FrontWindow()
+  Dim restoreCoordSysString As String
+  restoreCoordSysString = "Set " + SessionInfo(1)
+  Set CoordSys Layout Units "in"
+  Set Layout Window uniqueLayoutWin Zoom 75 Center (8.69674,6.80833)
+Set Window FrontWindow() Printer
+ Name "MapInfo PDF Printer Version 16.0 x64" Orientation Portrait Copies 1
+ Resolution 600
+ Papersize 9
+Map From REGBOUND,AERODROM,CITY
+  Position (0.276587,1.60873) Units "in"
+  Width 4.60868 Units "in" Height 3.85679 Units "in" 
+  Pen (1,2,0)  Priority 1 Into Window uniqueLayoutWin
+Set Window WindowID(0) Front
+Set Window FrontWindow() ScrollBars Off Autoscroll On Enhanced On Smooth Text Antialias Image High
+Set Map Redraw Off
+Set Map
+  CoordSys Earth Projection 1, 0
+  Center (30.53902496,47.3431643)
+  Zoom 1976.797221 Units "km"
+  Preserve Zoom Display Zoom
+  Distance Units "km" Area Units "sq km" XY Units "degree"
+shade 1 with Населення ranges apply all use color Brush (2,16711680,16777215) 
+  945.4: 1194.5 Brush (2,32768,16777215) Pen (1,2,0) ,
+  1194.5: 1352.1 Brush (2,5287936,16777215) Pen (1,2,0) ,
+  1352.1: 1466.8 Brush (2,11587584,16777215) Pen (1,2,0) ,
+  1466.8: 1517 Brush (2,16769024,16777215) Pen (1,2,0) ,
+  1517: 1889.7 Brush (2,16760832,16777215) Pen (1,2,0) ,
+  1889.7: 2094.8 Brush (2,16752640,16777215) Pen (1,2,0) ,
+  2094.8: 2606.5 Brush (2,16744448,16777215) Pen (1,2,0) ,
+  2606.5: 2753.8 Brush (2,16736256,16777215) Pen (1,2,0) ,
+  2753.8: 2827.1 Brush (2,16728064,16777215) Pen (1,2,0) ,
+  2827.1: 3888.8 Brush (2,16719872,16777215) Pen (1,2,0) ,
+  3888.8: 5266.9 Brush (2,16711680,16777215) Pen (1,2,0) 
+  default Brush (2,16777215,16777215) Pen (1,2,0) 
+  # use 1 round 0.01 inflect on Brush (2,16776960,16777215) at 3 by 0 color 1 # 
+Set Map
+  Layer 1
+    Display Value
+    Global Pen (1,2,0)  Brush (2,16777215,16777215)  Symbol (35,0,12)  Line (1,2,0)  Font ("Tahoma",0,9,0)
+    Selectable Off
+  Layer 2
+    Display Graphic
+    Global Pen (1,2,0) Brush (2,16777215,16777215) Symbol (35,0,12) Line (1,2,0) Font ("Tahoma",0,9,0)
+    Label Line None Position Center Font ("Tahoma",0,9,0) Pen (1,2,0) 
+      With КОД
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+  Layer 3
+    Display Graphic
+    Global Pen (1,2,0) Brush (2,16777215,16777215) Symbol (35,0,12) Line (1,2,0) Font ("Tahoma",0,9,0)
+    Label Line Arrow Position Right Font ("Tahoma",0,9,0) Pen (1,2,0) 
+      With КОД
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+  Layer 4
+    Display Graphic
+    Global Pen (1,2,0) Brush (2,16777215,16777215) Symbol (35,0,12) Line (1,2,0) Font ("Tahoma",0,9,0)
+    Label Line None Position Center Font ("Tahoma",0,9,0) Pen (1,2,0) 
+      With КОД
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+Set Map Redraw On
+set legend 
+  layer 1 
+    display on 
+    shades on 
+    symbols off 
+    lines off 
+    count on 
+    title auto Font ("Arial",0,9,0)
+    subtitle auto Font ("Arial",0,8,0)
+    ascending off 
+    ranges Font ("Arial",0,8,0)
+      auto display off ,
+      auto display on ,
+      auto display on ,
+      auto display on ,
+      auto display on ,
+      auto display on ,
+      auto display on ,
+      auto display on ,
+      auto display on ,
+      auto display on ,
+      auto display on ,
+      auto display on  
+Set Window FrontWindow() Printer
+ Name "MapInfo PDF Printer Version 16.0 x64" Orientation Portrait Copies 1
+ Papersize 9
+Create Designer Legend
+  Position (0,0) Units "in"
+  Width 0 Units "in" Height 0 Units "in" 
+  Custom
+  Default Frame Title "# Legend" Font ("Tahoma",0,10,0)
+  Default Frame Style "%" Font ("Tahoma",0,8,0)
+  Default Frame Line Width 36 Units "pt"
+  Default Frame Region Width 32 Units "pt"
+  Default Frame Region Height 14 Units "pt"
+  Default Frame Auto Font Size ON 
+  Frame From Layer 1
+    Position (5.21873,1.62835) Units "in"
+    Priority 2
+  Frame From Layer 4
+    Position (7.24254,1.65961) Units "in"
+    Priority 3
+    Title "CITY Legend" Font ("Tahoma",0,10,0)
+    Using Column object FromMapCatalog OFF Label Кількість_жителів 
+    Style Font ("Tahoma",0,8,0)
+      Text "11,3" Region Pen (1,2,0)  Brush (2,8421504,16777215) 
+      Text "126,1" Region Pen (1,2,16711680)  Brush (2,14694400,16777215) 
+      Text "20" Region Pen (1,2,12632256)  Brush (2,8421504,16777215) 
+      Text "8,8" Region Pen (1,2,8421504)  Brush (2,8421504,16777215) 
+      Text "53,1" Region Pen (1,2,14680064)  Brush (2,14694400,16777215) 
+      Text "2 785" Region Pen (1,2,12595200)  Brush (2,12595200,16777215) 
+      Text "84,6" Region Pen (1,2,16711680)  Brush (2,16711680,16777215) 
+      Text "20" Region Pen (1,2,0)  Brush (2,16711680,16777215) 
+      Text "82,7" Region Pen (1,2,0)  Brush (2,16736352,16777215) 
+      Text "178,6" Region Pen (1,2,16744448)  Brush (2,16744448,16777215) 
+      Text "103,7" Region Pen (1,2,0)  Brush (2,13658112,16777215) 
+      Text "81,7" Region Pen (1,2,13658112)  Brush (2,13658112,16777215) 
+  Set CoordSys Layout Units "in"
+Set Window uniqueLayoutWin Front
+Set Window uniqueLayoutWin Front
+Set Window uniqueLayoutWin Front
+  Run Command restoreCoordSysString
+  Undim restoreCoordSysString
+  UnDim uniqueLayoutWin

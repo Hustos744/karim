@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <title>Малювання Україна + збереження кольору</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-draw@1.0.4/dist/leaflet.draw.css" />
+  <style>
+    html, body, #map {
+      height: 100%;
+      margin: 0;
+    }
+
+    .leaflet-control-custom-buttons {
+      padding: 5px;
+    }
+
+    .leaflet-control-custom-buttons button,
+    .leaflet-control-custom-buttons input {
+      display: block;
+      margin: 5px 0;
+      width: 120px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet-draw@1.0.4/dist/leaflet.draw.js"></script>
+  <script src="https://unpkg.com/leaflet-geometryutil@0.9.3/src/leaflet.geometryutil.js"></script>
+
+  <script>
+    const map = L.map('map').setView([50.4501, 30.5234], 6); // Центр на Київ
+
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '© OpenStreetMap'
+    }).addTo(map);
+
+    const drawnItems = new L.FeatureGroup();
+    map.addLayer(drawnItems);
+
+    const drawControl = new L.Control.Draw({
+      position: 'topright',
+      draw: {
+        polyline: {
+          shapeOptions: { color: 'blue' }
+        },
+        polygon: {
+          allowIntersection: false,
+          showArea: true,
+          shapeOptions: {
+            color: 'green',
+            fillColor: '#00ff00',
+            fillOpacity: 0.4
+          }
+        },
+        circle: {
+          shapeOptions: {
+            color: 'red',
+            fillColor: '#ff0000',
+            fillOpacity: 0.3
+          }
+        },
+        rectangle: false,
+        marker: false,
+        circlemarker: false
+      },
+      edit: {
+        featureGroup: drawnItems
+      }
+    });
+
+    map.addControl(drawControl);
+
+    // Додавання фігур
+    map.on(L.Draw.Event.CREATED, function (event) {
+      let layer = event.layer;
+      let style = layer.options || {};
+
+      // Якщо це коло — конвертуємо в полігон
+      if (layer instanceof L.Circle) {
+        const latlng = layer.getLatLng();
+        const radius = layer.getRadius();
+        const points = 64;
+        const coords = [];
+
+        for (let i = 0; i < points; i++) {
+          const angle = (i / points) * 360;
+          const dest = L.GeometryUtil.destination(latlng, angle, radius);
+          coords.push([dest.lng, dest.lat]);
+        }
+        coords.push(coords[0]);
+
+        const circleGeoJSON = {
+          type: "Feature",
+          geometry: {
+            type: "Polygon",
+            coordinates: [coords]
+          },
+          properties: {
+            color: style.color,
+            fillColor: style.fillColor,
+            fillOpacity: style.fillOpacity
+          }
+        };
+
+        const poly = L.geoJSON(circleGeoJSON, {
+          style: {
+            color: style.color,
+            fillColor: style.fillColor,
+            fillOpacity: style.fillOpacity
+          }
+        });
+
+        poly.eachLayer(l => drawnItems.addLayer(l));
+      } else {
+        // Зберігаємо стилі в properties
+        layer.feature = {
+          type: "Feature",
+          properties: {
+            color: style.color,
+            fillColor: style.fillColor,
+            fillOpacity: style.fillOpacity
+          }
+        };
+        drawnItems.addLayer(layer);
+      }
+    });
+
+    // Кастомна панель з кнопками
+    L.Control.CustomButtons = L.Control.extend({
+      onAdd: function () {
+        const div = L.DomUtil.create('div', 'leaflet-control leaflet-bar leaflet-control-custom-buttons');
+
+        const saveBtn = document.createElement("button");
+        saveBtn.innerText = "💾 Зберегти";
+        saveBtn.onclick = saveGeoJSON;
+
+        const loadInput = document.createElement("input");
+        loadInput.type = "file";
+        loadInput.accept = ".geojson,.json";
+        loadInput.onchange = loadGeoJSON;
+
+        div.appendChild(saveBtn);
+        div.appendChild(loadInput);
+        return div;
+      },
+
+      onRemove: function () {}
+    });
+
+    L.control.customButtons = function (opts) {
+      return new L.Control.CustomButtons(opts);
+    }
+
+    L.control.customButtons({ position: 'topright' }).addTo(map);
+
+    // Збереження GeoJSON
+    function saveGeoJSON() {
+      const geojson = drawnItems.toGeoJSON();
+      geojson.features.forEach(feature => {
+        const layer = drawnItems.getLayers().find(l => l.feature && l.feature === feature);
+        if (layer) {
+          const opt = layer.options || {};
+          feature.properties.color = opt.color || '';
+          feature.properties.fillColor = opt.fillColor || '';
+          feature.properties.fillOpacity = opt.fillOpacity || '';
+        }
+      });
+
+      const blob = new Blob([JSON.stringify(geojson, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "map_drawings.geojson";
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    // Завантаження GeoJSON
+    function loadGeoJSON(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        const geojson = JSON.parse(e.target.result);
+        L.geoJSON(geojson, {
+          style: feature => ({
+            color: feature.properties.color || 'black',
+            fillColor: feature.properties.fillColor || 'gray',
+            fillOpacity: feature.properties.fillOpacity ?? 0.3
+          }),
+          onEachFeature: (feature, layer) => {
+            drawnItems.addLayer(layer);
+          }
+        });
+      };
+      reader.readAsText(file);
+    }
+  </script>
+</body>
+
+</html>
